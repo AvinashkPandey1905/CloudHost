@@ -259,13 +259,13 @@ export default function App() {
 
         <section className="glass-card">
           <h2 className="card-title">
-            <span style={{ marginRight: '0.35rem' }}>📊</span>
+            <span style={{ marginRight: '0.35rem' }}></span>
             Live Deployment Status
           </h2>
 
           {deployments.length === 0 ? (
             <div className="empty-state">
-              <span className="empty-icon">📁</span>
+              <span className="empty-icon"></span>
               <p>No client deployments initiated yet.</p>
               <p style={{ fontSize: '0.85rem' }}>Fill out the onboarding form to launch a client container.</p>
             </div>
